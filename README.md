@@ -76,7 +76,7 @@ ai-marketing-intelligence-assistant/
 
 Start the FastAPI backend:
 ```bash
-uvicorn app.api:app --reload --port 8000
+uvicorn api:app --app-dir app --reload --port 8000
 ```
 
 In another terminal, start the Streamlit dashboard:
