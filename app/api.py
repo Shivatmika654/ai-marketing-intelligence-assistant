@@ -30,6 +30,11 @@ def analyze_website(request: WebsiteRequest):
         website_url = str(request.url)
 
         page_data = fetch_page(website_url)
+        if "error" in page_data: 
+            raise HTTPException(
+                status_code=502,
+                detail=f"Unable to access website: {page_data['error']}"
+            )
 
         seo_results = analyze_seo(page_data)
 
