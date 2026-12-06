@@ -51,6 +51,8 @@ def analyze_website(request: WebsiteRequest):
             "ai_recommendations": recommendations
         }
 
+    except HTTPException:
+        raise
     except Exception as error:
         raise HTTPException(
             status_code=500,
