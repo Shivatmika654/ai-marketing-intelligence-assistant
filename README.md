@@ -112,3 +112,7 @@ The application supports downloading SEO audit reports in JSON and PDF formats.
 
 ## Author
 AI Marketing Intelligence Assistant – Project Submission
+
+## 🎥 Project Demo Video
+
+[Watch AI Marketing Intelligence Assistant Demo](https://drive.google.com/file/d/16m_X_24k1t43S6fQmnrgoj52FiAOD-qb/view?usp=sharing)
